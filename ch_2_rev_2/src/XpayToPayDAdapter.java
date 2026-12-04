@@ -5,4 +5,58 @@ public class XpayToPayDAdapter implements PayD{
     private Integer cVVNo;
     private Double totalAmount;
     private final Xpay xpay;
+
+    public XpayToPayDAdapter(Xpay xpay) {
+        this.xpay = xpay;
+    }
+
+    @Override
+    public String getCustCardNo() {
+        return "";
+    }
+
+    @Override
+    public String getCardOwnerName() {
+        return "";
+    }
+
+    @Override
+    public String getCardExpMonthDate() {
+        return "";
+    }
+
+    @Override
+    public Integer getCVVNo() {
+        return 0;
+    }
+
+    @Override
+    public Double getTotalAmount() {
+        return 0.0;
+    }
+
+    @Override
+    public void setCustCardNo(String custCardNo) {
+
+    }
+
+    @Override
+    public void setCardOwnerName(String cardOwnerName) {
+
+    }
+
+    @Override
+    public void setCardExpMonthDate(String cardExpMonthDate) {
+
+    }
+
+    @Override
+    public void setCVVNo(Integer cVVNo) {
+
+    }
+
+    @Override
+    public void setTotalAmount(Double totalAmount) {
+
+    }
 }
