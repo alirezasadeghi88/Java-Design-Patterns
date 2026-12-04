@@ -9,4 +9,5 @@ public interface PayD {
     public void setCardOwnerName(String cardOwnerName);
     public void setCardExpMonthDate(String cardExpMonthDate);
     public void setCVVNo(Integer cVVNo);
+    public void setTotalAmount(Double totalAmount);
 }
