@@ -5,6 +5,7 @@ Designing is an art and it comes with the experience. But there are some set of 
   <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT4KUuRhvTTbsoHnSBWts0reNz-o6ZVbIaZPGxwKznFRUQtc6fS_N9Zhja_&s=10" alt="Java-Design-Patterns" width="300">
 </p>
 
+
 ## Final Thoughts
 
 Good software design is not just about writing code that works; it is about writing code that is easy to understand, maintain, extend, and scale.
