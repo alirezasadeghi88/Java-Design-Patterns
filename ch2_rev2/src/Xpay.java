@@ -1,2 +1,8 @@
 public interface Xpay {
+    public String getCreditCardNo();
+    public String getCustomerName();
+    public String getCardExpMonth();
+    public String getCardExpYear();
+    public Short getCardCVVNo();
+    public Double getAmount();
 }
