@@ -4,4 +4,6 @@ public interface PayD {
     public String getCardExpMonthDate();
     public Integer getCVVNo();
     public Double getTotalAmount();
+
+    public void setCustCardNo(String custCardNo);
 }
