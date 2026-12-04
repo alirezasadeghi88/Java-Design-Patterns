@@ -6,4 +6,5 @@ public interface PayD {
     public Double getTotalAmount();
 
     public void setCustCardNo(String custCardNo);
+    public void setCardOwnerName(String cardOwnerName);
 }
