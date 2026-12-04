@@ -59,4 +59,13 @@ public class XpayToPayDAdapter implements PayD{
     public void setTotalAmount(Double totalAmount) {
 
     }
+
+    private void setProp(){
+        setCardOwnerName(this.xpay.getCustomerName());
+        setCustCardNo(this.xpay.getCreditCardNo());
+        setCardExpMonthDate(this.xpay.getCardExpMonth()+"/"+this.xpay.
+                getCardExpYear());
+        setCVVNo(this.xpay.getCardCVVNo().intValue());
+        setTotalAmount(this.xpay.getAmount());
+    }
 }
