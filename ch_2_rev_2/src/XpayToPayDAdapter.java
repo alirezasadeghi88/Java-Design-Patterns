@@ -1,2 +1,2 @@
-public class XpayToPayDAdapter {
+public class XpayToPayDAdapter implements PayD{
 }
