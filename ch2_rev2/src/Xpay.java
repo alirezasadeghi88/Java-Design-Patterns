@@ -7,4 +7,5 @@ public interface Xpay {
     public Double getAmount();
 
     public void setCreditCardNo(String creditCardNo);
+    public void setCustomerName(String customerName);
 }
