@@ -1,2 +1,7 @@
 public interface PayD {
+    public String getCustCardNo();
+    public String getCardOwnerName();
+    public String getCardExpMonthDate();
+    public Integer getCVVNo();
+    public Double getTotalAmount();
 }
