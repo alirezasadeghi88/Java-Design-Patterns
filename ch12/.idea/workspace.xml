@@ -4,7 +4,9 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="d700b8a1-51d1-40c8-b8a7-23fa530946da" name="Changes" comment="" />
+    <list default="true" id="d700b8a1-51d1-40c8-b8a7-23fa530946da" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/../ch13/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../ch13/.idea/misc.xml" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -21,9 +23,9 @@
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/.." />
   </component>
-  <component name="ProjectColorInfo"><![CDATA[{
-  "associatedIndex": 2
-}]]></component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 2
+}</component>
   <component name="ProjectId" id="3KOd0flq5KdFQGo8uMmyEB6a0Tw" />
   <component name="ProjectViewState">
     <option name="hideEmptyMiddlePackages" value="true" />
@@ -34,9 +36,11 @@
     "ModuleVcsDetector.initialDetectionPerformed": "true",
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
+    "RunOnceActivity.git.unshallow": "true",
     "RunOnceActivity.typescript.service.memoryLimit.init": "true",
     "git-widget-placeholder": "builder",
     "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "E:/projects/Java-Design-Patterns/ch12",
     "node.js.detected.package.eslint": "true",
     "node.js.detected.package.tslint": "true",
     "node.js.selected.package.eslint": "(autodetect)",
@@ -62,6 +66,7 @@
       <option name="presentableId" value="Default" />
       <updated>1791432343279</updated>
       <workItem from="1791432344610" duration="3217000" />
+      <workItem from="1791535091672" duration="144000" />
     </task>
     <servers />
   </component>
