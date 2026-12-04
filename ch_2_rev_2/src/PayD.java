@@ -7,4 +7,5 @@ public interface PayD {
 
     public void setCustCardNo(String custCardNo);
     public void setCardOwnerName(String cardOwnerName);
+    public void setCardExpMonthDate(String cardExpMonthDate);
 }
