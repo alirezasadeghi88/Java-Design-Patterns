@@ -11,4 +11,5 @@ public interface Xpay {
     public void setCardExpMonth(String cardExpMonth);
     public void setCardExpYear(String cardExpYear);
     public void setCardCVVNo(Short cardCVVNo);
+    public void setAmount(Double amount);
 }
