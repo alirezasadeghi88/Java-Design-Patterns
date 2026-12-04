@@ -1,2 +1,2 @@
-public class XpayImpl {
+public class XpayImpl implements Xpay{
 }
