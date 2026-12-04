@@ -5,4 +5,6 @@ public interface Xpay {
     public String getCardExpYear();
     public Short getCardCVVNo();
     public Double getAmount();
+
+    public void setCreditCardNo(String creditCardNo);
 }
