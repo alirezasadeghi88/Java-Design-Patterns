@@ -13,4 +13,13 @@ public class ScheduleServerFacade {
         scheduleServer.initializeListeners();
         scheduleServer.createSystemObjects();
     }
+
+    public void stopServer(){
+        scheduleServer.releaseProcesses();
+        scheduleServer.destory();
+        scheduleServer.destroySystemObjects();
+        scheduleServer.destoryListeners();
+        scheduleServer.destoryContext();
+        scheduleServer.shutdown();
+    }
 }
