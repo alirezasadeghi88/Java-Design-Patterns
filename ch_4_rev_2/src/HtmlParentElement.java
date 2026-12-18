@@ -34,6 +34,11 @@ public class HtmlParentElement extends HtmlTag{
     }
 
     @Override
+    public void removeChildTag(HtmlTag htmlTag){
+        childrenTag.remove(htmlTag);
+    }
+
+    @Override
     public void generateHtml() {
 
     }
