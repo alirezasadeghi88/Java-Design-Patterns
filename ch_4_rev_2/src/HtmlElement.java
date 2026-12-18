@@ -11,4 +11,24 @@ public class HtmlElement extends HtmlTag{
         this.endTag = endTag;
         this.tagBody = tagBody;
     }
+
+    @Override
+    public String getTagName() {
+        return "";
+    }
+
+    @Override
+    public void setStartTag(String tag) {
+
+    }
+
+    @Override
+    public void setEndTag(String tag) {
+
+    }
+
+    @Override
+    public void generateHtml() {
+
+    }
 }
