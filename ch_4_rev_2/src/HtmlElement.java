@@ -14,7 +14,7 @@ public class HtmlElement extends HtmlTag{
 
     @Override
     public String getTagName() {
-        return "";
+        return tagName;
     }
 
     @Override
