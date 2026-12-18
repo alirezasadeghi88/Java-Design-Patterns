@@ -45,6 +45,10 @@ public class HtmlParentElement extends HtmlTag{
 
     @Override
     public void generateHtml() {
-
+        System.out.println(startTag);
+        for(HtmlTagtag : childrenTag){
+            tag.generateHtml();
+        }
+        System.out.println(endTag);
     }
 }
