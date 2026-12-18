@@ -12,4 +12,24 @@ public class HtmlParentElement extends HtmlTag{
         this.endTag = endTag;
         this.childrenTag = childrenTag;
     }
+
+    @Override
+    public String getTagName() {
+        return "";
+    }
+
+    @Override
+    public void setStartTag(String tag) {
+
+    }
+
+    @Override
+    public void setEndTag(String tag) {
+
+    }
+
+    @Override
+    public void generateHtml() {
+
+    }
 }
