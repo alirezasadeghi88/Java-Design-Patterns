@@ -25,7 +25,7 @@ public class HtmlParentElement extends HtmlTag{
 
     @Override
     public void setEndTag(String tag) {
-
+        this.endTag=tag;
     }
 
     @Override
