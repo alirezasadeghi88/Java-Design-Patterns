@@ -20,7 +20,7 @@ public class HtmlParentElement extends HtmlTag{
 
     @Override
     public void setStartTag(String tag) {
-
+        this.startTag=tag;
     }
 
     @Override
