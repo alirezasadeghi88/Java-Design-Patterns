@@ -28,6 +28,11 @@ public class HtmlElement extends HtmlTag{
     }
 
     @Override
+    public void setTagBody(String tagBody){
+        this.tagBody=tagBody;
+    }
+
+    @Override
     public void generateHtml() {
 
     }
