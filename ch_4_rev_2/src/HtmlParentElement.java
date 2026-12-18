@@ -39,6 +39,11 @@ public class HtmlParentElement extends HtmlTag{
     }
 
     @Override
+    public List<HtmlTag>getChildren(){
+        return childrenTag;
+    }
+
+    @Override
     public void generateHtml() {
 
     }
