@@ -1,2 +1,2 @@
-public class HtmlParentElement {
+public class HtmlParentElement extends HtmlTag{
 }
