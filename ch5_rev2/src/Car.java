@@ -1,4 +1,9 @@
 public class Car {
     private final Product product;
     private final String carType;
+
+    public Car(Product product,String carType){
+        this.product=product;
+        this.carType=carType;
+    }
 }
