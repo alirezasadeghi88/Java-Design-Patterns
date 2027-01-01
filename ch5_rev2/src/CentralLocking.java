@@ -1,2 +1,2 @@
-public class CentralLocking {
+public class CentralLocking implements Product{
 }
