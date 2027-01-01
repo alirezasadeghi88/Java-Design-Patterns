@@ -10,5 +10,8 @@ public class CentralLocking implements Product{
         return "";
     }
 
-
+    @Override
+    public void produce() {
+        System.out.println("ProducingCentralLockingSystem");
+    }
 }
