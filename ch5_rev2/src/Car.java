@@ -9,4 +9,8 @@ public class Car {
 
     public abstract void assemble();
     public abstract void produceProduct();
+
+    public void printDetails(){
+        System.out.println("Car:"+carType+",Product:"+product.productName());
+    }
 }
