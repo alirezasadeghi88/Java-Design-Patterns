@@ -1,2 +1,2 @@
-public class GearLocking {
+public class GearLocking implements Product{
 }
