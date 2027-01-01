@@ -9,4 +9,9 @@ public class GearLocking implements Product{
     public String productName(){
         return productName;
     }
+
+    @Override
+    public void produce(){
+        System.out.println("Producing Gear Locking System");
+    }
 }
